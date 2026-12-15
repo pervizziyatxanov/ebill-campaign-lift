@@ -1,0 +1,5 @@
+arm,households,online_share,mean_kwh,mean_tenure
+bill_insert,2407,0.43083,245.11550,9.83880
+email,3665,0.43492,248.53943,10.10832
+holdout,2335,0.41884,249.78458,10.01413
+sms,3593,0.43334,246.53688,9.92040
