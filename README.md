@@ -2,6 +2,8 @@
 
 **Synthetic data.** In this simulated utility campaign, 12,000 households were randomly assigned to SMS, email, a printed bill insert or a holdout group that received no reminder. The data generator sets different response probabilities by channel, so these figures illustrate how to evaluate a campaign.
 
+The [Python analysis](ebill/lift.py) uses pandas and NumPy to compare each reminder with the holdout group and estimate the cost of an extra registration.
+
 ## What would the marketing team do next?
 
 SMS had the biggest estimated gain over the holdout. Email cost **0.37 AZN per additional registration**, compared with **0.48 AZN for SMS**. If the budget is tight, test email first among reachable households. Before rolling out a second contact, run a separate trial to learn whether SMS adds value after email. Each household here had only one assignment.
