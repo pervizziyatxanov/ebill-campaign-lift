@@ -1,5 +1,7 @@
 # Which e-bill reminder earns an extra registration?
 
+https://github.com/user-attachments/assets/6d5fe15d-a3fe-4443-a1c8-737eee4db576
+
 **Synthetic data.** In this simulated utility campaign, 12,000 households were randomly assigned to SMS, email, a printed bill insert or a holdout group that received no reminder. The data generator sets different response probabilities by channel, so these figures illustrate how to evaluate a campaign.
 
 The [Python analysis](ebill/lift.py) uses pandas and NumPy to compare each reminder with the holdout group and estimate the cost of an extra registration.
